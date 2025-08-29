@@ -1,0 +1,88 @@
+#nav{
+     width: 100%;
+     height: 120px;
+     background-color: gray;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+
+#contenido{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background-color: rgb(188, 207, 79);
+    justify-content: center;
+    align-items: center;
+
+}
+img{
+    padding: 10px;
+    width: 300px;
+    height: 300px;
+}
+p{
+    padding: 10px;
+    text-align: justify;
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+#hobbies{
+    padding: 10px;
+    width: 100%;
+    height: 350px;
+    background-color: rgba(196, 214, 145, 0.795);
+}
+#horario{
+    padding: 10px;
+    width: 100%;
+    height: 350px;
+    background-color: rgb(182, 182, 12);
+}
+#contacto{
+     width: 100%;
+     height: 350px;
+     background-color: rgb(43, 153, 226);
+}
+
+#footer{
+     width: 100%;
+     height: 150px;
+     background-color: rgb(70, 95, 45);
+}
+form{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+#contacto label{
+    display: block;
+    margin-top: 3px;
+    font-weight: bold;
+}
+
+#contacto input{
+    display: block;
+    margin-top: 3px;
+    border: 1px solid #cccccc49;
+    border-radius: 25px;
+}
+
+footer p{
+    margin: 5px 0;
+}
+footer a{
+    color: rgba(13, 197, 197, 0.685);
+    text-decoration: none;
+    margin: 0 8px;
+    transition: color 0.3s;                                                                                                                                                                                                                                                                                           ;
+}
+
+footer a:hover {
+    color: #b81414ce;
+}
+
+
+
